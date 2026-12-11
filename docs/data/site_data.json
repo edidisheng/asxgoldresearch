@@ -1,157 +1,157 @@
 {
- "generated_utc": "2026-12-09 23:59 UTC",
+ "generated_utc": "2026-12-11 02:29 UTC",
  "errors": [],
  "screener": [
   {
    "ticker": "WGX",
    "name": "Westgold Resrouces",
    "stage": "producer",
-   "price": 6.4,
-   "ev_oz": 341.0,
-   "adj_peer_ev_oz": 636.0,
-   "discount_pct": 46.4,
+   "price": 6.0,
+   "ev_oz": 318.1,
+   "adj_peer_ev_oz": 592.2,
+   "discount_pct": 46.3,
    "signal": "CHEAP \u2705"
   },
   {
    "ticker": "NST",
    "name": "Northern Star Resources",
    "stage": "producer",
-   "price": 24.1,
-   "ev_oz": 471.5,
-   "adj_peer_ev_oz": 614.2,
-   "discount_pct": 23.2,
-   "signal": "CHEAP \u2705"
+   "price": 23.5,
+   "ev_oz": 459.3,
+   "adj_peer_ev_oz": 568.7,
+   "discount_pct": 19.2,
+   "signal": "FAIR  \u26a0\ufe0f"
   },
   {
    "ticker": "RMS",
    "name": "Ramelius Resources",
    "stage": "producer",
-   "price": 4.1,
-   "ev_oz": 594.9,
-   "adj_peer_ev_oz": 593.6,
-   "discount_pct": -0.2,
+   "price": 3.8,
+   "ev_oz": 552.7,
+   "adj_peer_ev_oz": 553.1,
+   "discount_pct": 0.1,
    "signal": "FAIR  \u26a0\ufe0f"
   },
   {
    "ticker": "RRL",
    "name": "Regis Resources",
    "stage": "producer",
-   "price": 7.2,
-   "ev_oz": 607.5,
-   "adj_peer_ev_oz": 591.6,
-   "discount_pct": -2.7,
+   "price": 6.7,
+   "ev_oz": 557.0,
+   "adj_peer_ev_oz": 552.4,
+   "discount_pct": -0.8,
    "signal": "FAIR  \u26a0\ufe0f"
   },
   {
    "ticker": "GMD",
    "name": "Genesis Minerals",
    "stage": "producer",
-   "price": 8.3,
-   "ev_oz": 620.4,
-   "adj_peer_ev_oz": 589.4,
-   "discount_pct": -5.3,
+   "price": 7.7,
+   "ev_oz": 574.1,
+   "adj_peer_ev_oz": 549.6,
+   "discount_pct": -4.5,
    "signal": "FAIR  \u26a0\ufe0f"
-  },
-  {
-   "ticker": "CMM",
-   "name": "Capricorn Metals",
-   "stage": "producer",
-   "price": 15.9,
-   "ev_oz": 751.9,
-   "adj_peer_ev_oz": 567.5,
-   "discount_pct": -32.5,
-   "signal": "RICH  \ud83d\udea9"
   },
   {
    "ticker": "BGL",
    "name": "Bellevue Gold",
    "stage": "producer",
-   "price": 1.7,
-   "ev_oz": 769.6,
-   "adj_peer_ev_oz": 564.5,
-   "discount_pct": -36.3,
+   "price": 1.6,
+   "ev_oz": 703.8,
+   "adj_peer_ev_oz": 527.9,
+   "discount_pct": -33.3,
+   "signal": "RICH  \ud83d\udea9"
+  },
+  {
+   "ticker": "CMM",
+   "name": "Capricorn Metals",
+   "stage": "producer",
+   "price": 15.0,
+   "ev_oz": 706.3,
+   "adj_peer_ev_oz": 527.5,
+   "discount_pct": -33.9,
    "signal": "RICH  \ud83d\udea9"
   }
  ],
  "margin": {
-  "spot_aud": 5849,
+  "spot_aud": 5666,
   "slope_per_100": 11,
-  "r2": 0.16,
+  "r2": 0.19,
   "rows": [
    {
     "ticker": "WGX",
     "aisc_aud_oz": 2802,
-    "margin": 3046.7,
-    "ev_oz": 341.0,
-    "fair_ev_oz": 563.8,
-    "mispricing_pct": 39.5
+    "margin": 2863.6,
+    "ev_oz": 318.1,
+    "fair_ev_oz": 523.5,
+    "mispricing_pct": 39.2
    },
    {
     "ticker": "NST",
     "aisc_aud_oz": 2651,
-    "margin": 3197.7,
-    "ev_oz": 471.5,
-    "fair_ev_oz": 580.3,
-    "mispricing_pct": 18.7
+    "margin": 3014.6,
+    "ev_oz": 459.3,
+    "fair_ev_oz": 539.7,
+    "mispricing_pct": 14.9
    },
    {
     "ticker": "RMS",
     "aisc_aud_oz": 1973,
-    "margin": 3875.7,
-    "ev_oz": 594.9,
-    "fair_ev_oz": 654.3,
-    "mispricing_pct": 9.1
+    "margin": 3692.6,
+    "ev_oz": 552.7,
+    "fair_ev_oz": 612.5,
+    "mispricing_pct": 9.8
    },
    {
     "ticker": "CMM",
     "aisc_aud_oz": 1617,
-    "margin": 4231.7,
-    "ev_oz": 751.9,
-    "fair_ev_oz": 693.2,
+    "margin": 4048.6,
+    "ev_oz": 706.3,
+    "fair_ev_oz": 650.8,
     "mispricing_pct": -8.5
    },
    {
     "ticker": "GMD",
     "aisc_aud_oz": 2797,
-    "margin": 3051.7,
-    "ev_oz": 620.4,
-    "fair_ev_oz": 564.3,
-    "mispricing_pct": -9.9
+    "margin": 2868.6,
+    "ev_oz": 574.1,
+    "fair_ev_oz": 524.1,
+    "mispricing_pct": -9.6
    },
    {
     "ticker": "RRL",
     "aisc_aud_oz": 3244,
-    "margin": 2604.7,
-    "ev_oz": 607.5,
-    "fair_ev_oz": 515.5,
-    "mispricing_pct": -17.8
+    "margin": 2421.6,
+    "ev_oz": 557.0,
+    "fair_ev_oz": 476.1,
+    "mispricing_pct": -17.0
    },
    {
     "ticker": "BGL",
     "aisc_aud_oz": 2604,
-    "margin": 3244.7,
-    "ev_oz": 769.6,
-    "fair_ev_oz": 585.4,
-    "mispricing_pct": -31.5
+    "margin": 3061.6,
+    "ev_oz": 703.8,
+    "fair_ev_oz": 544.8,
+    "mispricing_pct": -29.2
    }
   ]
  },
  "dashboard": {
   "regime": "BEAR",
-  "price": 5849,
-  "ma200": 6212,
-  "mom12m_pct": -8.0,
-  "stretch_pct": -5.8,
-  "stretch_pctile": 8,
+  "price": 5571,
+  "ma200": 6202,
+  "mom12m_pct": -12.8,
+  "stretch_pct": -10.2,
+  "stretch_pctile": 3,
   "macro": [
    {
     "name": "Real 10y yield",
-    "detail": "2.88%, +1.00pp over 12m",
+    "detail": "2.81%, +0.90pp over 12m",
     "reading": "headwind (rising)"
    },
    {
     "name": "US Dollar (DXY)",
-    "detail": "104.6, +5.4% over 12m",
+    "detail": "105.6, +6.9% over 12m",
     "reading": "headwind (USD rising)"
    },
    {
