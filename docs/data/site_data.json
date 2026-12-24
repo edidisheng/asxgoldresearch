@@ -1,55 +1,55 @@
 {
- "generated_utc": "2026-12-23 16:27 UTC",
+ "generated_utc": "2026-12-24 16:18 UTC",
  "errors": [],
  "screener": [
   {
    "ticker": "WGX",
    "name": "Westgold Resrouces",
    "stage": "producer",
-   "price": 5.9,
-   "ev_oz": 311.8,
-   "adj_peer_ev_oz": 585.2,
-   "discount_pct": 46.7,
+   "price": 6.1,
+   "ev_oz": 323.9,
+   "adj_peer_ev_oz": 602.3,
+   "discount_pct": 46.2,
    "signal": "CHEAP \u2705"
   },
   {
    "ticker": "NST",
    "name": "Northern Star Resources",
    "stage": "producer",
-   "price": 22.3,
-   "ev_oz": 434.8,
-   "adj_peer_ev_oz": 564.7,
-   "discount_pct": 23.0,
+   "price": 23.0,
+   "ev_oz": 448.8,
+   "adj_peer_ev_oz": 581.5,
+   "discount_pct": 22.8,
    "signal": "CHEAP \u2705"
   },
   {
    "ticker": "RRL",
    "name": "Regis Resources",
    "stage": "producer",
-   "price": 6.6,
-   "ev_oz": 545.4,
-   "adj_peer_ev_oz": 546.3,
-   "discount_pct": 0.2,
+   "price": 6.7,
+   "ev_oz": 556.5,
+   "adj_peer_ev_oz": 563.6,
+   "discount_pct": 1.3,
    "signal": "FAIR  \u26a0\ufe0f"
   },
   {
    "ticker": "RMS",
    "name": "Ramelius Resources",
    "stage": "producer",
-   "price": 3.8,
-   "ev_oz": 556.7,
-   "adj_peer_ev_oz": 544.4,
-   "discount_pct": -2.3,
+   "price": 3.9,
+   "ev_oz": 572.6,
+   "adj_peer_ev_oz": 560.9,
+   "discount_pct": -2.1,
    "signal": "FAIR  \u26a0\ufe0f"
   },
   {
    "ticker": "GMD",
    "name": "Genesis Minerals",
    "stage": "producer",
-   "price": 7.6,
-   "ev_oz": 566.0,
-   "adj_peer_ev_oz": 542.8,
-   "discount_pct": -4.3,
+   "price": 7.9,
+   "ev_oz": 587.7,
+   "adj_peer_ev_oz": 558.4,
+   "discount_pct": -5.3,
    "signal": "FAIR  \u26a0\ufe0f"
   },
   {
@@ -57,111 +57,111 @@
    "name": "Bellevue Gold",
    "stage": "producer",
    "price": 1.5,
-   "ev_oz": 683.0,
-   "adj_peer_ev_oz": 523.3,
-   "discount_pct": -30.5,
+   "ev_oz": 696.9,
+   "adj_peer_ev_oz": 540.2,
+   "discount_pct": -29.0,
    "signal": "RICH  \ud83d\udea9"
   },
   {
    "ticker": "CMM",
    "name": "Capricorn Metals",
    "stage": "producer",
-   "price": 15.4,
-   "ev_oz": 725.3,
-   "adj_peer_ev_oz": 516.3,
-   "discount_pct": -40.5,
+   "price": 15.9,
+   "ev_oz": 751.4,
+   "adj_peer_ev_oz": 531.1,
+   "discount_pct": -41.5,
    "signal": "RICH  \ud83d\udea9"
   }
  ],
  "margin": {
-  "spot_aud": 5526,
+  "spot_aud": 5595,
   "slope_per_100": 13,
-  "r2": 0.25,
+  "r2": 0.26,
   "rows": [
    {
     "ticker": "WGX",
     "aisc_aud_oz": 2802,
-    "margin": 2724.3,
-    "ev_oz": 311.8,
-    "fair_ev_oz": 511.1,
-    "mispricing_pct": 39.0
+    "margin": 2792.7,
+    "ev_oz": 323.9,
+    "fair_ev_oz": 525.6,
+    "mispricing_pct": 38.4
    },
    {
     "ticker": "NST",
     "aisc_aud_oz": 2651,
-    "margin": 2875.3,
-    "ev_oz": 434.8,
-    "fair_ev_oz": 530.3,
-    "mispricing_pct": 18.0
+    "margin": 2943.7,
+    "ev_oz": 448.8,
+    "fair_ev_oz": 545.9,
+    "mispricing_pct": 17.8
    },
    {
     "ticker": "RMS",
     "aisc_aud_oz": 1973,
-    "margin": 3553.3,
-    "ev_oz": 556.7,
-    "fair_ev_oz": 616.7,
-    "mispricing_pct": 9.7
+    "margin": 3621.7,
+    "ev_oz": 572.6,
+    "fair_ev_oz": 637.0,
+    "mispricing_pct": 10.1
    },
    {
     "ticker": "CMM",
     "aisc_aud_oz": 1617,
-    "margin": 3909.3,
-    "ev_oz": 725.3,
-    "fair_ev_oz": 662.1,
-    "mispricing_pct": -9.6
+    "margin": 3977.7,
+    "ev_oz": 751.4,
+    "fair_ev_oz": 684.8,
+    "mispricing_pct": -9.7
    },
    {
     "ticker": "GMD",
     "aisc_aud_oz": 2797,
-    "margin": 2729.3,
-    "ev_oz": 566.0,
-    "fair_ev_oz": 511.7,
-    "mispricing_pct": -10.6
+    "margin": 2797.7,
+    "ev_oz": 587.7,
+    "fair_ev_oz": 526.3,
+    "mispricing_pct": -11.7
    },
    {
     "ticker": "RRL",
     "aisc_aud_oz": 3244,
-    "margin": 2282.3,
-    "ev_oz": 545.4,
-    "fair_ev_oz": 454.8,
-    "mispricing_pct": -19.9
+    "margin": 2350.7,
+    "ev_oz": 556.5,
+    "fair_ev_oz": 466.2,
+    "mispricing_pct": -19.4
    },
    {
     "ticker": "BGL",
     "aisc_aud_oz": 2604,
-    "margin": 2922.3,
-    "ev_oz": 683.0,
-    "fair_ev_oz": 536.3,
-    "mispricing_pct": -27.4
+    "margin": 2990.7,
+    "ev_oz": 696.9,
+    "fair_ev_oz": 552.2,
+    "mispricing_pct": -26.2
    }
   ]
  },
  "dashboard": {
   "regime": "BEAR",
-  "price": 5526,
-  "ma200": 6128,
-  "mom12m_pct": -18.3,
-  "stretch_pct": -9.8,
-  "stretch_pctile": 3,
+  "price": 5595,
+  "ma200": 6120,
+  "mom12m_pct": -17.3,
+  "stretch_pct": -8.6,
+  "stretch_pctile": 4,
   "macro": [
    {
     "name": "Real 10y yield",
-    "detail": "2.87%, +0.99pp over 12m",
+    "detail": "2.86%, +0.94pp over 12m",
     "reading": "headwind (rising)"
    },
    {
     "name": "US Dollar (DXY)",
-    "detail": "106.4, +8.3% over 12m",
+    "detail": "106.1, +8.3% over 12m",
     "reading": "headwind (USD rising)"
    },
    {
     "name": "5y breakeven infl.",
-    "detail": "2.16%, 3y z-score -1.19",
+    "detail": "2.18%, 3y z-score -1.07",
     "reading": "headwind (infl. expectations depressed)"
    }
   ],
-  "cot_net_pct_oi": 29.3,
-  "cot_pctile_3y": 48,
+  "cot_net_pct_oi": 28.5,
+  "cot_pctile_3y": 45,
   "cot_note": "not extreme"
  },
  "quarterly_date": "2026-07-31",
