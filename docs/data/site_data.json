@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24 16:18 UTC",
+ "generated_utc": "2026-12-25 16:25 UTC",
  "errors": [],
  "screener": [
   {
@@ -74,14 +74,14 @@
   }
  ],
  "margin": {
-  "spot_aud": 5595,
+  "spot_aud": 5588,
   "slope_per_100": 13,
   "r2": 0.26,
   "rows": [
    {
     "ticker": "WGX",
     "aisc_aud_oz": 2802,
-    "margin": 2792.7,
+    "margin": 2786.2,
     "ev_oz": 323.9,
     "fair_ev_oz": 525.6,
     "mispricing_pct": 38.4
@@ -89,7 +89,7 @@
    {
     "ticker": "NST",
     "aisc_aud_oz": 2651,
-    "margin": 2943.7,
+    "margin": 2937.2,
     "ev_oz": 448.8,
     "fair_ev_oz": 545.9,
     "mispricing_pct": 17.8
@@ -97,7 +97,7 @@
    {
     "ticker": "RMS",
     "aisc_aud_oz": 1973,
-    "margin": 3621.7,
+    "margin": 3615.2,
     "ev_oz": 572.6,
     "fair_ev_oz": 637.0,
     "mispricing_pct": 10.1
@@ -105,7 +105,7 @@
    {
     "ticker": "CMM",
     "aisc_aud_oz": 1617,
-    "margin": 3977.7,
+    "margin": 3971.2,
     "ev_oz": 751.4,
     "fair_ev_oz": 684.8,
     "mispricing_pct": -9.7
@@ -113,7 +113,7 @@
    {
     "ticker": "GMD",
     "aisc_aud_oz": 2797,
-    "margin": 2797.7,
+    "margin": 2791.2,
     "ev_oz": 587.7,
     "fair_ev_oz": 526.3,
     "mispricing_pct": -11.7
@@ -121,7 +121,7 @@
    {
     "ticker": "RRL",
     "aisc_aud_oz": 3244,
-    "margin": 2350.7,
+    "margin": 2344.2,
     "ev_oz": 556.5,
     "fair_ev_oz": 466.2,
     "mispricing_pct": -19.4
@@ -129,7 +129,7 @@
    {
     "ticker": "BGL",
     "aisc_aud_oz": 2604,
-    "margin": 2990.7,
+    "margin": 2984.2,
     "ev_oz": 696.9,
     "fair_ev_oz": 552.2,
     "mispricing_pct": -26.2
@@ -138,11 +138,11 @@
  },
  "dashboard": {
   "regime": "BEAR",
-  "price": 5595,
+  "price": 5608,
   "ma200": 6120,
-  "mom12m_pct": -17.3,
-  "stretch_pct": -8.6,
-  "stretch_pctile": 4,
+  "mom12m_pct": -17.1,
+  "stretch_pct": -8.4,
+  "stretch_pctile": 5,
   "macro": [
    {
     "name": "Real 10y yield",
@@ -151,12 +151,12 @@
    },
    {
     "name": "US Dollar (DXY)",
-    "detail": "106.1, +8.3% over 12m",
+    "detail": "106.1, +8.2% over 12m",
     "reading": "headwind (USD rising)"
    },
    {
     "name": "5y breakeven infl.",
-    "detail": "2.18%, 3y z-score -1.07",
+    "detail": "2.16%, 3y z-score -1.20",
     "reading": "headwind (infl. expectations depressed)"
    }
   ],
