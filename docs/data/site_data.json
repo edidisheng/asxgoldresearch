@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31 17:04 UTC",
+ "generated_utc": "2027-01-01 17:15 UTC",
  "errors": [
   "margin: single positional indexer is out-of-bounds"
  ],
@@ -78,25 +78,25 @@
  "margin": null,
  "dashboard": {
   "regime": "BEAR",
-  "price": 5523,
+  "price": 5558,
   "ma200": 6087,
-  "mom12m_pct": -15.7,
-  "stretch_pct": -9.3,
+  "mom12m_pct": -15.2,
+  "stretch_pct": -8.7,
   "stretch_pctile": 4,
   "macro": [
    {
     "name": "Real 10y yield",
-    "detail": "2.89%, +0.98pp over 12m",
+    "detail": "2.90%, +1.00pp over 12m",
     "reading": "headwind (rising)"
    },
    {
     "name": "US Dollar (DXY)",
-    "detail": "107.4, +9.2% over 12m",
+    "detail": "107.4, +9.3% over 12m",
     "reading": "headwind (USD rising)"
    },
    {
     "name": "5y breakeven infl.",
-    "detail": "2.15%, 3y z-score -1.26",
+    "detail": "2.22%, 3y z-score -0.82",
     "reading": "headwind (infl. expectations depressed)"
    }
   ],
